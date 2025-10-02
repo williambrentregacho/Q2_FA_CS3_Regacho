@@ -1,0 +1,27 @@
+* {
+    text-align: center;
+    margin-left: 70px;
+    margin-right: 70px;
+}
+
+header {
+    border: 1px solid black;
+}
+
+nav {
+    border: 1px solid black;
+}
+
+section{
+    border: 1px solid black;
+    float: left;
+}
+
+aside {
+    border: 1px solid black;
+    padding-bottom: 124px;
+}
+
+footer {
+    border: 1px solid black;
+}
